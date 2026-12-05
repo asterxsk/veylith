@@ -130,10 +130,12 @@ applications, Mantine without Tailwind, or daisyUI for compatible HTML and non-R
 Native interfaces keep their platform conventions. Free components come through ordinary
 project-local tools, without a companion-skill or account setup step.
 
-Only two references remain: [system selection](skills/design/references/systems.md), read when
-choosing a system, and [custom Rust installers](skills/design/references/rust-installer.md), read
-only after a Rust-app user asks for or accepts that option. Portable archives, updates, and
-publishing are included only when part of the shipping brief.
+Three references keep the skill modular: [system selection](skills/design/references/systems.md),
+read when choosing a system; [frontend libraries](skills/design/references/libraries.md), read when
+picking focused UI, motion, chart, interaction, state, or styling libraries; and
+[custom Rust installers](skills/design/references/rust-installer.md), read only after a Rust-app
+user asks for or accepts that option. Portable archives, updates, and publishing are included only
+when part of the shipping brief.
 
 ```bash
 npx skills add asterxsk/skills --skill design -g
@@ -205,6 +207,7 @@ skills/design/
 ├── agents/openai.yaml          display name and default prompt
 └── references/
     ├── systems.md             short selection guide, loaded when choosing a system
+    ├── libraries.md           curated frontend library picks, loaded when choosing focused libraries
     └── rust-installer.md      custom Rust installer, loaded only when requested
 skills/office/
 ├── SKILL.md                    the loop, code mode, and untrusted-content boundaries
@@ -220,7 +223,8 @@ assets/                         banner and mark
 ## Credits
 
 Design references [Coss UI](https://coss.com/ui), [Mantine](https://mantine.dev),
-[daisyUI](https://daisyui.com), and the
+[daisyUI](https://daisyui.com), [ShitUI](https://shitui.in/docs/installation), Emil Kowalski's
+curated UI library picks, and the
 [Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines).
 Their components and documentation belong to their respective authors.
 Office uses the [ArtCraft](https://getartcraft.com) Crafting Apps and
